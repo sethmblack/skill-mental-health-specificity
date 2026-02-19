@@ -3,8 +3,9 @@ name: mental-health-specificity
 description: Replace generic mental health terminology with specific brand names, dosages, institutions, therapeutic concepts, and mundane details that normalize mental illness through radical specificity witho...
 license: MIT
 metadata:
+  version: 1.0.4480
   author: sethmblack
-  version: 1.0.1
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - mental-health-specificity
 - storytelling
